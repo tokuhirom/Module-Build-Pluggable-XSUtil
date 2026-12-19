@@ -2,6 +2,8 @@ Revision history for Perl extension Module::Build::Pluggable::XSUtil
 
 {{$NEXT}}
 
+1.04 2026-12-19T07:17:07Z
+
     - Document how to pass extra options to the compiler (#5)
     - Add GitHub Actions CI and remove Travis CI
     - Require Module::Build::Pluggable 0.11 for tests (fixes test failures on Perl 5.26+)
