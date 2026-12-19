@@ -12,10 +12,6 @@ jobs:
   test:
     runs-on: ubuntu-latest
     timeout-minutes: 30
-    env:
-      # Test::Module::Build::Pluggable 0.10 runs `do 'Build.PL'`, which needs
-      # '.' in @INC (removed from @INC in Perl 5.26).
-      PERL_USE_UNSAFE_INC: 1
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
