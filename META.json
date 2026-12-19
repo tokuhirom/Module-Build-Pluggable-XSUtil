@@ -52,7 +52,7 @@
             "Module::Build::Pluggable::Base" : "0",
             "XSLoader" : "0.02",
             "parent" : "0",
-            "perl" : "5.008005"
+            "perl" : "5.024"
          }
       },
       "test" : {
