@@ -6,7 +6,7 @@ requires 'ExtUtils::ParseXS', '2.21';
 requires 'Module::Build::Pluggable', '0.10';
 requires 'XSLoader', '0.02';
 requires 'parent';
-requires 'perl', '5.008005';
+requires 'perl', '5.024';
 requires 'ExtUtils::CBuilder';
 requires 'Module::Build::Pluggable::Base';
 

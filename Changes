@@ -2,6 +2,9 @@ Revision history for Perl extension Module::Build::Pluggable::XSUtil
 
 {{$NEXT}}
 
+    - Require Perl 5.24 or later (the Perl toolchain minimum).
+    - CI: test on Perl 5.44, 5.42 and 5.24.
+
 1.04 2026-12-19T07:17:07Z
 
     - Document how to pass extra options to the compiler (#5)
