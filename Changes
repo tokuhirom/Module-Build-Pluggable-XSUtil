@@ -2,6 +2,8 @@ Revision history for Perl extension Module::Build::Pluggable::XSUtil
 
 {{$NEXT}}
 
+    - Document how to pass extra options to the compiler (#5)
+
 1.03 2016-09-14T08:34:57Z
 
     commit a0e1cfa8f9cf98ccea23800ff130b49c08457be8
